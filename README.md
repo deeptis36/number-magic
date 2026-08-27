@@ -1,0 +1,2 @@
+# number-magic
+Number Magic
