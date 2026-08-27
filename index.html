@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Number Magic</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header><div class="mini">✦ NUMBER EXPERIMENT</div><h1>Number <span>Magic</span></h1></header>
+
+<section class="board">
+  <div class="prediction" id="prediction">
+    <small>PREDICTION</small>
+    <strong id="predValue">?</strong>
+    <em id="predNote">Your predicted final total will appear here</em>
+  </div>
+
+  <div class="play">
+    <div class="prompt" id="prompt">Give me your first number</div>
+    <div class="sub" id="sub">Pick any positive whole number.</div>
+    <div class="inputline" id="inputline">
+      <input id="input" type="number" inputmode="numeric" placeholder="Type a number" autocomplete="off">
+      <button id="go">Continue →</button>
+    </div>
+    <div class="thinking hidden" id="thinking"><span></span><span></span><span></span><b id="thinkingText">I'm choosing my number…</b></div>
+  </div>
+
+  <div class="sum">
+    <div class="sum-title"><span>LIVE SUM</span><b id="phase">Waiting to begin</b></div>
+    <div class="equation" id="equation"><div class="placeholder">Your numbers and my numbers will build here.</div></div>
+    <div class="running"><span>Running total</span><strong id="running">0</strong></div>
+  </div>
+</section>
+
+<section class="reveal hidden" id="reveal">
+  <div class="burst">✦</div>
+  <small>YOU SAW THIS BEFORE THE GAME</small>
+  <div class="match"><strong id="leftResult">0</strong><span>=</span><strong id="rightResult">0</strong></div>
+  <h2>Exactly the same.</h2>
+  <p>The number predicted at the start is the number your trail created.</p>
+  <button id="again">Play again ↻</button>
+</section>
+</main>
+<script src="app.min.js"></script>
+</body></html>
